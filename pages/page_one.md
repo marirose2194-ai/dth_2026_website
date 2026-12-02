@@ -10,7 +10,7 @@ Open source software, presents it self as a form of attainable digital equality,
 
 
 
-### References
+##References
 
 - LibreOffice (n.d), ‘Who are we?’. Available at: https://www.libreoffice.org/who-are-we/ (Accessed: 09 November 2026)
   
