@@ -67,7 +67,7 @@ section {
 /* hero banner */
 
 #pageHero {
-  background-image: url("./images/skagen.jpg");
+  background-image: url("./images/daniel-thomas-6_NXEMZbUq0-unsplash.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -75,7 +75,7 @@ section {
 }
 
 #bannerShadow {
-  background-color: rgba(237, 148, 15, 0.668);
+  background-color: rgba(237, 148, 15, 0.042);
   height: 100%;
 }
 
@@ -233,3 +233,4 @@ main img {
   align-self: center;
   margin: 0;
 }
+

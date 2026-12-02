@@ -23,4 +23,4 @@ Open source software, presents it self as a form of attainable digital equality,
 
 
 
-![The beach at Skagen](./assets/images/skagen.jpg)
+

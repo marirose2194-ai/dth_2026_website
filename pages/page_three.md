@@ -36,4 +36,4 @@ I wouldn’t use it for my thesis, but not because this particular open source s
 
 
 
-![The beach at Skagen](./assets/images/skagen.jpg)
+
