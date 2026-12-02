@@ -20,11 +20,10 @@
 
 body {
   font-family: var(--projectFont);
-  width: 0
-  padding: 0
-  margin: 0 auto;
+  padding: 0;
+  margin: 0;
   font-weight: 300;
-  background-color: #b6573d;
+  color: #b65f3d
 }
 
 /* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
@@ -74,11 +73,11 @@ section {
   background-position: center;
   background-repeat: no-repeat;
   height: 40vh;
-  color:#d9a441
+  color: #d9a441
 }
 
 #bannerShadow {
-  background-color: rgba(237, 148, 15, 0.042);
+  background-color: rgba(237, 148, 15, 0);
   height: 100%;
 }
 
