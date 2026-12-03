@@ -69,7 +69,17 @@ const moveCarousel = (e, direction) => {
         btnRight.removeAttribute("disabled");
       }
       break;
-  }
+    case 4:
+      if (direction == "prev") {
+        artInFocus = parseInt(artInFocus) - 1;
+        console.log(typeof artInFocus);
+        console.log(artInFocus);
+        artInFocus = artInFocus.toString();
+        featureArt(artInFocus);
+        btnRight.classList.remove("btnDisabled");
+        btnRight.removeAttribute("disabled");
+      }
+      break;
 };
 
 // only pages that have a carousel get the buttons wired up
