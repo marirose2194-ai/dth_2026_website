@@ -80,6 +80,8 @@ const moveCarousel = (e, direction) => {
         btnRight.removeAttribute("disabled");
       }
       break;
+      
+  }
 };
 
 // only pages that have a carousel get the buttons wired up
