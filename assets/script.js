@@ -68,14 +68,6 @@ const moveCarousel = (e, direction) => {
         btnRight.classList.remove("btnDisabled");
         btnRight.removeAttribute("disabled");
         featureArt(artInFocus);
-      } else if (direction == "next") {
-        artInFocus = parseInt(artInFocus) + 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
-        featureArt(artInFocus);
       }
       break;
     case 4:
