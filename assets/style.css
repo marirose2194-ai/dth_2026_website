@@ -6,7 +6,7 @@
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
   --white: #e4ab0d;
-  --black:#111111;
+  --black: #4e4545;
   --blue: #d45252;
   --light-blue: #d6eaff;
   --green: #9de38c;
@@ -17,6 +17,7 @@
 }
 
 /* individual element styles */
+
 body {
   font-family: var(--projectFont);
   padding: 0;
