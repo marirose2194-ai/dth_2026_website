@@ -27,14 +27,7 @@ body {
   
 }
 
-.confetti {
-position: absolute;
-top: -20px;
-width: 14px;
-height: 22px;
-border-radius: 3px;
-animation: fall 5s linear infinite;
-}
+
 
 /* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
 a {
@@ -246,3 +239,11 @@ main img {
   margin: 0;
 }
 
+.confetti {
+position: absolute;
+top: -20px;
+width: 14px;
+height: 22px;
+border-radius: 3px;
+animation: fall 5s linear infinite;
+}
