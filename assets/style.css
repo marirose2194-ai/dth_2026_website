@@ -27,6 +27,15 @@ body {
   
 }
 
+.confetti {
+  position: absolute;
+  top: -20px;
+  width: 14px;
+  height: 22px;
+  border-radius: 3px;
+  animation: fall 5s linear infinite;
+}
+
 /* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
 a {
   color: inherit; /* the "inherit" property ensures that the element uses the same style as its parent - an element specific style will overwrite this property*/
